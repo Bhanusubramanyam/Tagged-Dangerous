@@ -1,0 +1,561 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/Gemini_Generated_Image_jiqmrzjiqmrzjiqm.png");
+    background-size: cover;
+    color: #192033;
+}
+
+/* Main Section */
+.curriculum-section {
+    width: 100%;
+    padding: 50px 6%;
+    background-color: rgba(251, 247, 239, 0.9);
+}
+
+.section-container {
+    max-width: 1350px;
+    margin: auto;
+
+}
+
+/* Heading */
+.section-tag {
+    display: inline-block;
+    background-color: #192033;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.section-heading h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #606675;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 750px;
+}
+
+.section-heading {
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width:900px) {
+    .section-heading {
+        display: Block;
+
+    }
+}
+
+/* Scrollable Grade Bar */
+.grade-scroll {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 18px 5px;
+    margin-top: 20px;
+
+}
+
+.grade-scroll button,
+.subject-scroll button {
+    flex-shrink: 0;
+    border: 1px solid #e5e5e5;
+    background-color: white;
+    padding: 14px 22px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 9999px;
+}
+
+.grade-scroll .active {
+    background-color: #192033;
+    color: white;
+}
+
+/* Scrollable Subject Bar */
+.subject-scroll {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 12px 5px 20px;
+}
+
+.subject-scroll .subject-active1 {
+    background-color: #0B2967;
+    color: white;
+}
+
+.subject-scroll .subject-active2 {
+    background-color: #D73537;
+    color: white;
+}
+
+.subject-scroll .subject-active3 {
+    background-color: #1E934B;
+    color: white;
+}
+
+.subject-scroll .subject-active4 {
+    background-color: #724CAB;
+    color: white;
+}
+
+/* Custom Scrollbar */
+.grade-scroll::-webkit-scrollbar,
+.subject-scroll::-webkit-scrollbar {
+    height: 6px;
+}
+
+.grade-scroll::-webkit-scrollbar-thumb,
+.subject-scroll::-webkit-scrollbar-thumb {
+    background-color: #b7b7b7;
+    border-radius: 20px;
+}
+
+.grade-scroll::-webkit-scrollbar-track,
+.subject-scroll::-webkit-scrollbar-track {
+    background-color: #eee6d9;
+    border-radius: 20px;
+}
+
+/* Main Curriculum Card */
+.curriculum-card {
+    background-color: white;
+    border: 1px solid #f0e7c9;
+    border-radius: 28px;
+    padding: 35px;
+    margin-top: 10px;
+}
+
+/* Curriculum Heading */
+.curriculum-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    border-bottom: 1px solid #eeeeee;
+    padding-bottom: 28px;
+}
+
+.grade-label {
+    display: inline-block;
+    background-color: #edf3ff;
+    color: #3980dc;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.unit-count {
+    color: #656b77;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+.curriculum-header h2 {
+    font-size: 28px;
+    line-height: 1.4;
+    margin-top: 15px;
+    max-width: 950px;
+}
+
+.progress {
+    min-width: 140px;
+    text-align: center;
+}
+
+.progress span {
+    color: #969ba5;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.progress h3 {
+    font-size: 19px;
+    margin-top: 8px;
+}
+
+/* Unit Cards */
+.unit-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+
+.unit-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #626b78;
+    font-size: 14px;
+}
+
+.xp1 {
+    border: 1px solid #DF691C;
+    background-color: #FCEAD8;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #DF691C;
+
+}
+
+.xp2 {
+    border: 1px solid #DFA21A;
+    background-color: #FEF4D5;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #DFA21A;
+}
+
+.xp3 {
+    border: 1px solid #1D7CB9;
+    background-color: #E5F4FB;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #1D7CB9;
+}
+
+.unit-card h3 {
+    font-size: 19px;
+    margin-top: 20px;
+    line-height: 1.4;
+}
+
+.unit-card p {
+    color: #737985;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+.start-btn {
+    background-color: #3980dc;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: auto;
+    margin-top: 22px;
+}
+
+/* Hover Effects */
+.grade-scroll button:hover,
+.subject-scroll button:hover {
+    transform: translateY(-2px);
+}
+
+.start-btn:hover {
+    background-color: #2568c0;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+
+    .unit-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .curriculum-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .progress {
+        text-align: left;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .curriculum-section {
+        padding: 30px 15px;
+    }
+
+    .section-heading h1 {
+        font-size: 27px;
+    }
+
+    .section-heading p {
+        font-size: 15px;
+    }
+
+    .curriculum-card {
+        padding: 20px;
+    }
+
+    .curriculum-header h2 {
+        font-size: 22px;
+    }
+
+    .unit-container {
+        grid-template-columns: 1fr;
+    }
+
+    .unit-card {
+        min-height: 230px;
+    }
+
+    .unit-count {
+        display: block;
+        margin: 12px 0 0;
+    }
+}
+
+.B-img {
+    height: 50px;
+    width: 50px;
+    position: relative;
+    bottom: 50px;
+    right: 50px;
+}
+
+.B-img:hover {
+    transform: scale(2);
+}
+
+.B-img:click {
+    transform: scale(2);
+}
+
+@media (max-width: 600px) {
+    .B-img {
+        height: 50px;
+        width: 50px;
+        position: relative;
+        bottom: 50px;
+        right: 50px;
+        padding-left: 10px;
+    }
+}
+
+.B-img2 {
+    /*     display:flex;
+justify-content: flex-end; */
+    height: 75px;
+    width: 75px;
+    position: relative;
+    left: 60px;
+}
+
+.B-img2:hover {
+    transform: scale(2);
+}
+
+.B-img2:click {
+    transform: scale(2);
+}
+
+@media (max-width:900px) {
+    .B-img2 {
+        display: none;
+    }
+}
+
+.B-active1 {
+    background-color: #ffffff;
+}
+
+.subject-active:hover {
+    background-color: #192033;
+}
+
+.B-img3 {
+    display: flex;
+    justify-content: flex-start;
+    height: 100px;
+    width: 100px;
+}
+
+.B-book {
+    height: 100px;
+    width: 100px;
+}
+
+.B-play {
+    height: 250px;
+    width: 250px;
+}
+
+.B-play:hover {
+    transform: rotate(360deg);
+    transition: ease 6s;
+
+}
+
+.B-play:click {
+    transform: rotate(360deg);
+    transition: ease 6s;
+
+}
+
+.B-active1:hover {
+    position: relative;
+    background:
+        linear-gradient(#ffffff, #ffffff) padding-box,
+        linear-gradient(90deg, #e35b80, #fad36a, #1e934b, #067ae9, #724cab) border-box;
+    border: 2.5px solid transparent;
+    border-radius: 9999px;
+    box-shadow: 0 4px 12px rgba(114, 76, 171, 0.12);
+    color: black;
+}
+
+.B-active2:hover {
+    position: relative;
+    background:
+        linear-gradient(#ffffff, #ffffff) padding-box,
+        linear-gradient(90deg, #e35b80, #fad36a, #1e934b, #067ae9, #724cab) border-box;
+    border: 2.5px solid transparent;
+    border-radius: 9999px;
+    box-shadow: 0 4px 12px rgba(114, 76, 171, 0.12);
+}
+
+.B-active3:hover {
+    position: relative;
+    background:
+        linear-gradient(#ffffff, #ffffff) padding-box,
+        linear-gradient(90deg, #e35b80, #fad36a, #1e934b, #067ae9, #724cab) border-box;
+    border: 2.5px solid transparent;
+    border-radius: 9999px;
+    box-shadow: 0 4px 12px rgba(114, 76, 171, 0.12);
+}
+
+.B-active4:hover {
+    position: relative;
+    background:
+        linear-gradient(#ffffff, #ffffff) padding-box,
+        linear-gradient(90deg, #e35b80, #fad36a, #1e934b, #067ae9, #724cab) border-box;
+    border: 2.5px solid transparent;
+    border-radius: 9999px;
+    box-shadow: 0 4px 12px rgba(114, 76, 171, 0.12);
+}
+
+.B-active5:hover {
+    position: relative;
+    background:
+        linear-gradient(#ffffff, #ffffff) padding-box,
+        linear-gradient(90deg, #e35b80, #fad36a, #1e934b, #067ae9, #724cab) border-box;
+    border: 2.5px solid transparent;
+    border-radius: 9999px;
+    box-shadow: 0 4px 12px rgba(114, 76, 171, 0.12);
+}
+
+.unit-card:hover {
+    background-color: #fafbfc;
+    border: 1px solid #e3e5e8;
+}
+
+.unit-card {
+    background-color: #F8F4EA;
+    border: solid 1px orange;
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    min-height: 250px;
+}
+
+.B-cat {
+    position: relative;
+    height: 150px;
+    width: 150px;
+    margin-left: auto;
+}
+
+.closed {
+    height: 100px;
+    width: 100px;
+}
+
+/* Second image */
+.open {
+    height: 100px;
+    width: 100px;
+    display: none;
+}
+
+/* When hovering over parent */
+.Accident:hover .closed {
+    display: none;
+}
+
+.Accident:hover .open {
+    display: block;
+}
+
+.Accident .B-img3:hover {
+    transform: translateX(100vw);
+    transition: ease-in 2s;
+}
+
+.Accident {
+    padding-top: 40px;
+    display: flex;
+}
+
+.Accident:click .closed {
+    display: none;
+}
+
+.Accident:click .open {
+    display: block;
+}
+
+.Accident .B-img3:click {
+    transform: translateX(100vw);
+    transition: ease-in 2s;
+}
+
+.peak {
+    height: 150px;
+    width: 150px;
+    margin-left: auto;
+}
+
+.curriculum-card::before {
+    content: "";
+
+    position: absolute;
+    top: 350px;
+    right: 0px;
+
+    width: 300px;
+    height: 300px;
+
+    background-image: url("https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/Screenshot_2026-12-02_131329_1.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+@media (max-width:900px) {
+    .curriculum-card::before {
+        display: None;
+    }
+}
