@@ -1,9 +1,694 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rainbow Junior - Learning Platform</title>
+
+    <link rel="stylesheet" href="p.css">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- MAIN FIXED HEADER -->
+
+    <header class="p-main-header">
+
+        <nav class="p-navbar">
+
+            <!-- Left Navigation -->
+
+            <div class="p-nav-left">
+                <a href="#curriculum">Courses</a>
+                <a href="#grade-section">Grade Tracks</a>
+                <a href="#practice">Practice Lab</a>
+            </div>
+
+
+            <!-- Center Logo -->
+
+            <div class="p-logo">
+
+                <img class="p-rainbow-icon" src="https://res.cloudinary.com/l4w8syxh/image/upload/v1796208984/rainbow.png">
+                <!-- <i class="fa-solid fa-rainbow"></i> -->
+
+                <div class="p-logo-text">
+                    <h2 style="color:#b8bac1;">Rainbow</h2>
+                    <span>JUNIOR</span>
+                </div>
+
+                <small>GRADES 1–5</small>
+
+            </div>
+
+
+            <!-- Right Navigation -->
+
+            <div class="p-nav-right">
+
+                <a href="#progress">Progress</a>
+
+                <button class="p-sound-btn">
+                    <i class="fa-solid fa-volume-high"></i>
+                </button>
+
+                <div class="p-xp">
+                    <i class="fa-solid fa-fire"></i> 1d
+                    <span>|</span> 0 XP
+                </div>
+                <a href="#B-main" class="p-start-btn">
+                    Start Lesson
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="p-hero">
+
+            <!-- Background Stars -->
+
+            <span class="p-star p-star1"></span>
+            <span class="p-star p-star2"></span>
+            <span class="p-star p-star3"></span>
+            <span class="p-star p-star4"></span>
+            <span class="p-star p-star5"></span>
+            <span class="p-star p-star6"></span>
+
+
+            <div class="p-hero-content">
+
+                <!-- Academy Tag -->
+
+                <div class="p-academy-tag">
+
+                    <span>
+                        <span class="p-red">R </span>
+                        <span class="p-orange">A </span>
+                        <span class="p-yellow">I </span>
+                        <span class="p-green">N </span>
+                        <span class="p-blue">B </span>
+                        <span class="p-indigo">O </span>
+                        <span class="p-purple">W </span>
+                    </span>
+
+
+
+                    <span>|</span>
+
+                    <span style="color:#b8bac1">Elementary Academy • Grades 1–5</span>
+
+                </div>
+
+
+                <!-- Main Heading -->
+
+                <h1 id=B-main>Junior</h1>
+
+                <h2 style="color:#b8bac1;">
+                    Structured Online Learning for Grades 1–5
+                </h2>
+
+                <p>
+                    Master foundational skills in Mathematics, Reading
+                    Comprehension, General Science, and Logical Reasoning
+                    through interactive micro-lessons and focused skill drills.
+                </p>
+
+
+                <!-- Hero Buttons -->
+
+                <div class="p-hero-buttons">
+
+                    <a href="#grade-section" class="p-explore-btn">
+                        Explore Grade Tracks
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+
+                    <a href="#practice" class="p-practice-btn">
+                        Enter Practice Lab
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- Features -->
+
+                <div class="p-features">
+
+                    <div>
+                        <span class="p-green-dot"></span>
+                        Grades 1–5 Standards-Aligned
+                    </div>
+
+                    <div>
+                        <span class="p-blue-dot"></span>
+                        4 Core Subjects + Guided Units
+                    </div>
+
+                    <div>
+                        <span class="p-yellow-dot"></span>
+                        Instant Feedback & Step Explanations
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Bottom Rainbow -->
+
+
+
+        </section>
+
+
+        <!-- INTRODUCTION SECTION -->
+
+
+
+
+
+
+
+        <!-- Rainbow Curve -->
+
+        <section class="p-curve-section">
+            <!-- dark wave shape + rainbow drawn with SVG -->
+            <svg class="p-curve-svg" viewBox="0 0 1600 560" preserveAspectRatio="none">
+                <!-- dark area that curves into the cream background -->
+                <path d="M0 0 H1600 V45 C1300 30 900 20 520 80
+               C600 140 620 200 520 230 C380 280 150 290 0 300 Z" fill="#1e2129" />
+                <!-- rainbow bands (outer to inner) -->
+                <g fill="none" stroke-linecap="round">
+                    <path d="M0 0 C400 60 900 -10 990 50 C1060 110 760 120 760 170 C760 230 950 270 1110 310" stroke="#ff4d4d" stroke-width="16" />
+                    <path d="M0 10 C400 70 880 0 965 55 C1030 105 750 120 750 172 C750 235 945 275 1110 312" stroke="#ff9f1c" stroke-width="16" />
+                    <path d="M0 22 C400 80 860 12 940 60 C1000 100 740 120 740 175 C740 240 940 280 1110 314" stroke="#ffd60a" stroke-width="16" />
+                    <path d="M0 34 C400 90 840 24 915 65 C970 95 730 120 730 178 C730 245 935 285 1110 316" stroke="#4ade80" stroke-width="16" />
+                    <path d="M0 46 C400 100 820 36 890 70 C940 92 720 120 720 180 C720 250 930 290 1110 318" stroke="#3b82f6" stroke-width="18" />
+                </g>
+            </svg>
+
+            <p class="p-curve-text" style="color:#b8bac1;">
+                Designed for young scholars aged 6 to 11. Each lesson pairs clear conceptual
+                instruction with active problem-solving to build lasting academic confidence.
+            </p>
+            <img class="p-cat-image" src="https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/LECTURA.png">
         
-    </body>
+            <img class="p-dragon-img" src="https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/Chibi_Dragon_Reading_Sticker.png">
+
+            <img class="p-cloud-img1" src="https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/download_9.png">
+            <img class="p-cloud-img2" src="https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/download_9.png">
+
+        </section>
+
+
+
+    </main>
+
+
+    <!-- HEAD END -->
+
+    <!-- SECTION ONE STARTS -->
+
+    <section class="S-section">
+        <div class="s-mastery-section" id="curriculum">
+            <div class="s-container">
+
+                <div class="s-header-box">
+                    <p class="s-watermark-text" style="color:white;">CORE MASTERY</p>
+                    <h1 class="s-main-heading">Build Core Academic Mastery</h1>
+                    <div class="s-B-cat">
+                        <img class="s-closed" src="https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D0%B5_-_Edited.png" alt="Closed character">
+                        <img class="s-open" src="https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/%D1%87%D1%82%D0%B5%D0%BD%D0%B8%D0%B5_-_Edited_1.png" alt="Open character">
+                    </div>
+                    <p class="s-sub-heading">
+                        Four foundational disciplines structured sequentially from Grade 1 through Grade 5.
+                        Select any subject card to inspect its grade-specific units.
+                    </p>
+                </div>
+
+                <div class="s-cards-grid">
+
+                    <div class="s-card s-math-card">
+                        <div class="s-card-top">
+                            <span class="s-badge">CORE SUBJECT 01</span>
+                            <span class="s-icon-box">Σ</span>
+                        </div>
+                        <div class="s-card-middle">
+                            <h2 class="s-card-title">Mathematics</h2>
+                            <p class="s-card-text">
+                                Number Sense, Multiplication and Division, Fractions, Geometry, and Multi-Step Word Problems.
+                            </p>
+                        </div>
+                        <div class="s-card-bottom">
+                            <span class="s-track-text">Grades 1-5 Track</span>
+                            <a href="#math" class="s-card-btn s-math-btn">View Syllabus -></a>
+                        </div>
+                        <div class="s-card-hover-overlay">View Units -></div>
+                    </div>
+
+                    <div class="s-card s-english-card">
+                        <div class="s-card-top">
+                            <span class="s-badge">CORE SUBJECT 02</span>
+                            <span class="s-icon-box">Aa</span>
+                        </div>
+                        <div class="s-card-middle">
+                            <h2 class="s-card-title">English and Literature</h2>
+                            <p class="s-card-text">
+                                Reading Comprehension, Grammar and Syntax, Vocabulary in Context, and Structured Writing.
+                            </p>
+                        </div>
+                        <div class="s-card-bottom">
+                            <span class="s-track-text">Grades 1-5 Track</span>
+                            <a href="#english" class="s-card-btn s-english-btn">View Syllabus -></a>
+                        </div>
+                        <div class="s-card-hover-overlay">View Units -></div>
+                    </div>
+
+                    <div class="s-card s-science-card">
+                        <div class="s-card-top">
+                            <span class="s-badge">CORE SUBJECT 03</span>
+                            <span class="s-icon-box">*</span>
+                        </div>
+                        <div class="s-card-middle">
+                            <h2 class="s-card-title">General Science</h2>
+                            <p class="s-card-text">
+                                Earth and Space Systems, Matter and Energy, Ecosystems and Life Cycles, and the Scientific Method.
+                            </p>
+                        </div>
+                        <div class="s-card-bottom">
+                            <span class="s-track-text">Grades 1-5 Track</span>
+                            <a href="#science" class="s-card-btn s-science-btn">View Syllabus -></a>
+                        </div>
+                        <div class="s-card-hover-overlay">View Units -></div>
+                    </div>
+
+                    <div class="s-card s-logic-card">
+                        <div class="s-card-top">
+                            <span class="s-badge">CORE SUBJECT 04</span>
+                            <span class="s-icon-box">#</span>
+                        </div>
+                        <div class="s-card-middle">
+                            <h2 class="s-card-title">Logic and Reasoning</h2>
+                            <p class="s-card-text">
+                                Pattern Recognition, Deductive Puzzles, Spatial Reasoning, and Algorithmic Step Sequencing.
+                            </p>
+                        </div>
+                        <div class="s-card-bottom">
+                            <span class="s-track-text">Grades 1-5 Track</span>
+                            <a href="#logic" class="s-card-btn s-logic-btn">View Syllabus -></a>
+                        </div>
+                        <div class="s-card-hover-overlay">View Units -></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom-left character: slides to the right on hover -->
+            <img src="https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/Gemini_Generated_Image_al7fa4al7fa4al7f_1.png" alt="Bottom left character" class="s-bottom-char s-bottom-left-slide">
+
+            <!-- Optional bottom-center character -->
+            <img src="https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/secondary_1.png" alt="Bottom center character" class="s-bottom-char s-bottom-center-char">
+
+            <!-- Optional bottom-right character -->
+            <img src="https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/star_1.png" alt="Bottom right character" class="s-bottom-char s-bottom-right-char">
+        </div>
+    </section>
+
+
+    <!-- SECTION ONE ENDS -->
+
+    <!-- SECTION TWO STARTS -->
+
+    <section class="curriculum-section" id="grade-section">
+
+
+
+        <div class="section-container">
+
+
+            <!-- Heading -->
+            <div class="section-heading">
+                <img class="B-play" src="https://res.cloudinary.com/hsbbrk3a/image/upload/f_auto/q_auto/Our_Vision_Mission___Kesar_International_School.png">
+                <div class="B-head">
+                    <span class="section-tag">STRUCTURED CURRICULUM TRACKS</span>
+
+                    <h1>Grades 1–5 Unit & Syllabus Breakdown</h1>
+
+                    <p>
+                        Select a grade level and subject to explore
+                        guided micro-lessons and earn mastery checkpoints.
+                    </p>
+                </div>
+            </div>
+            <!-- Scrollable Grade Selection -->
+            <div class="grade-scroll">
+
+                <button class="B-active1">Grade 1</button>
+                <button class="B-active2">Grade 2</button>
+                <button class="B-active3">Grade 3</button>
+                <button class="B-active4">Grade 4</button>
+                <button class="B-active5">Grade 5</button>
+
+            </div>
+
+            <!-- Scrollable Subject Selection -->
+            <div class="subject-scroll">
+
+                <button class="subject-active1 sub1">Mathematics</button>
+                <button class="subject-active2 sub2">English & Literature</button>
+                <button class="subject-active3 sub3">General Science</button>
+                <button class="subject-active4 sub4">Logic & Reasoning</button>
+
+            </div>
+
+            <!-- Curriculum Card -->
+            <div class="curriculum-card">
+
+                <img src="https://cdn-icons-png.flaticon.com/256/11172/11172333.png" class="B-img">
+
+                <div class="curriculum-header">
+
+
+                    <div>
+                        <span class="grade-label">
+                            GRADE 1 • MATHEMATICS
+                        </span>
+
+                        <span class="unit-count">
+                            3 Structured Units • 45 Mins Total
+                        </span>
+
+                        <h2>
+                            Place Value to 100, Addition & Subtraction
+                            Strategies, and 2D/3D Shapes
+                        </h2>
+                    </div>
+
+                    <div class="progress">
+                        <span>TRACK COMPLETION</span>
+                        <h3>0 / 3 Units</h3>
+                        <h3>Mastered</h3>
+                    </div>
+                    <img src="https://cdn-icons-png.flaticon.com/256/6347/6347139.png" class="B-img2">
+                </div>
+
+                <!-- Unit Cards -->
+                <div class="unit-container" id="practice">
+
+                    <div class="unit-card">
+
+                        <div class="unit-info">
+                            <span>◷ 12 mins</span>
+                            <span class="xp1">+50 XP</span>
+                        </div>
+
+                        <h3>Unit 1.1: Tens and Ones Place Value</h3>
+
+                        <p>
+                            Decompose two-digit numbers into groups
+                            of tens and single ones.
+                        </p>
+
+                        <button class="start-btn">Explore Unit →</button>
+
+                    </div>
+
+
+                    <div class="unit-card">
+
+                        <div class="unit-info">
+                            <span>◷ 15 mins</span>
+                            <span class="xp2">+50 XP</span>
+                        </div>
+
+                        <h3>Unit 1.2: Making Ten to Add & Subtract</h3>
+
+                        <p>
+                            Use number bonds of 10 to solve mental
+                            addition quickly.
+                        </p>
+
+                        <button class="start-btn">Explore Unit →</button>
+
+                    </div>
+
+                    <div class="unit-card">
+
+                        <div class="unit-info">
+                            <span>◷ 12 mins</span>
+                            <span class="xp3">+50 XP</span>
+                        </div>
+
+                        <h3>Unit 1.3: Defining Attributes of Shapes</h3>
+
+                        <p>
+                            Classify triangles, rectangles, hexagons,
+                            and cubes by sides and vertices.
+                        </p>
+
+                        <button class="start-btn">Explore Unit →</button>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+            <div class="Accident">
+                <img class="B-img3" src="https://cdn-icons-png.flaticon.com/256/7649/7649572.png">
+
+
+                <div class="B-cat">
+                    <img class="closed" src="https://cdn-icons-png.flaticon.com/256/6467/6467808.png">
+                    <img class="open" src="https://cdn-icons-png.flaticon.com/256/6467/6467792.png">
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SECTION TWO ENDS  -->
+
+    <!-- SECTION THREE STARTS -->
+
+    <section id="progress">
+
+        <div class="container">
+
+            <!-- LEFT CARD -->
+
+            <div class="left">
+
+                <h2>Parent Review</h2>
+
+                <h1>What Parents Say's About Us</h1>
+
+                <div class="reviews">
+
+                    <div class="review-card">
+                        <h3>Rahul's Parent</h3>
+
+                        <div class="stars">★★★★★</div>
+
+                        <p>
+                            Rahul has improved a lot in his studies.
+                            Thank you for your support.
+                        </p>
+                    </div>
+
+
+                    <div class="review-card">
+                        <h3>Ananya's Parent</h3>
+
+                        <div class="stars">★★★★★</div>
+
+                        <p>
+                            Ananya enjoys learning every day.
+                            We are very happy with her progress.
+                        </p>
+                    </div>
+
+
+                    <div class="review-card">
+                        <h3>Arjun's Parent</h3>
+
+                        <div class="stars">★★★★☆</div>
+
+                        <p>
+                            Arjun is improving his knowledge
+                            and communication skills.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SECTION -->
+
+            <div class="right">
+
+                <h4>OUR PEDAGOGICAL APPROACH</h4>
+
+                <h1>Focused, Distraction-Free Elementary Learning</h1>
+
+                <p>
+                    Elementary learners thrive when concepts are explained
+                    clearly and practiced immediately. Every module on
+                    Rainbow Junior follows a proven 3-stage mastery loop:
+                </p>
+
+                <div class="step">
+                    <h3>1. Concise Concept Rule:</h3>
+                    <p>Clear definitions and visual formulas without clutter.</p>
+                </div>
+
+                <div class="step">
+                    <h3>2. Guided Worked Example:</h3>
+                    <p>Step-by-step walkthrough before independent practice.</p>
+                </div>
+
+                <div class="step">
+                    <h3>3. Mastery Checkpoint:</h3>
+                    <p>Immediate feedback with step explanations so mistakes become learning moments.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SECTION THREE ENDS -->
+
+    <!-- FOOTER STARTS -->
+
+
+    <footer class="p-footer">
+
+        <!-- Top CTA Section -->
+        <div class="p-footer-banner">
+
+            <div class="p-banner-content">
+                <h5>GRADES 1-5 CURRICULUM</h5>
+
+                <h1>Begin Today’s Guided Micro-Lesson</h1>
+
+                <p>
+                    Complete a 3-step concept lesson in Mathematics,
+                    English, Science, or Logic and earn
+                    <br>+50 Mastery XP.
+                </p>
+            </div>
+
+            <div class="p-banner-button">
+                <a href="#practice">Launch Grade 1 Lesson →</a>
+            </div>
+
+        </div>
+
+
+        <!-- Main Footer Section -->
+        <div class="p-footer-content">
+
+            <!-- Column 1 -->
+            <div class="p-footer-column p-brand">
+
+                <h2>Rainbow <span>Junior</span></h2>
+
+                <p>
+                    Structured online academic learning for
+                    elementary students in Grades 1-5.
+                    Ad-free, standards-aligned, and self-paced.
+                </p>
+
+            </div>
+
+
+            <!-- Column 2 -->
+            <div class="p-footer-column">
+
+                <h3>CORE SUBJECTS</h3>
+
+                <ul>
+                    <li>Elementary Mathematics</li>
+                    <li>English & Literature</li>
+                    <li>General Science</li>
+                    <li>Logic & Critical Thinking</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Column 3 -->
+            <div class="p-footer-column">
+
+                <h3>GRADE LEVELS</h3>
+
+                <ul>
+                    <li>Grade 1 Curriculum (Ages 6-7)</li>
+                    <li>Grade 2 Curriculum (Ages 7-8)</li>
+                    <li>Grade 3 Curriculum (Ages 8-9)</li>
+                    <li>Grades 4 & 5 (Ages 9-11)</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Column 4 -->
+            <div class="p-footer-column">
+
+                <h3>STANDARDS & SAFETY</h3>
+
+                <ul class="p-safety-list">
+                    <li>✓ 100% Ad-Free Learning Environment</li>
+                    <li>✓ Step-by-Step Worked Solutions</li>
+                    <li>✓ COPPA Student Privacy Safe</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- Bottom Footer -->
+        <div class="p-footer-bottom">
+
+            <p>
+                © 2026 Rainbow Junior Elementary Academy.
+                All rights reserved.
+            </p>
+
+            <p>
+                Structured Online Learning for Grades 1-5
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+</body>
+
 </html>
