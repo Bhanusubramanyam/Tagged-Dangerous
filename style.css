@@ -363,42 +363,63 @@ body {
 
 .p-star {
     position: absolute;
-    width: 5px;
-    height: 5px;
-    background-color: #858b98;
-    transform: rotate(45deg);
+    width: 6px;
+    height: 6px;
+    background-color: white;
+    border-radius: 50%;
+
+    animation: sparkle 1.5s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0.2;
+        transform: scale(0.1) rotate(45deg);
+        box-shadow: 0 0 2px white;
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(0.4) rotate(45deg);
+        box-shadow: 0 0 15px 5px white;
+    }
 }
 
 .p-star1 {
     top: 15%;
     left: 38%;
+    animation-delay: 0s;
 }
 
 .p-star2 {
     top: 20%;
     right: 12%;
+    animation-delay: 2s;
 }
 
 .p-star3 {
     top: 48%;
     left: 4%;
+    animation-delay: 1s;
 }
 
 .p-star4 {
     top: 35%;
     right: 35%;
+    animation-delay: 1s;
 }
 
 .p-star5 {
     bottom: 22%;
     left: 32%;
+    animation-delay: 2s;
 }
 
 .p-star6 {
     bottom: 30%;
     right: 18%;
+    animation-delay: 1.5s;
 }
-
 
 
 
@@ -2866,3 +2887,26 @@ body {
 .s-bottom-char{
     width:150px;
 }
+/* .p-star {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: white;
+    border-radius: 50%;
+    z-index: 999;
+    animation: star-glitter 1s infinite alternate !important;
+}
+
+@keyframes star-glitter {
+    from {
+        opacity: 0.2;
+        transform: scale(0.5);
+        box-shadow: 0 0 2px white;
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(2);
+        box-shadow: 0 0 15px 5px white;
+    }
+} */
