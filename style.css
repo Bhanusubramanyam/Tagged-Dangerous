@@ -484,6 +484,12 @@ body {
     pointer-events: none;
     animation: char-float 3s ease-in-out infinite;
 }
+@media (max-width:900px){
+.p-dragon-img{
+    display: none;
+}
+
+}
 .p-dragon-img:hover{
     transform: rotate(0deg) translateY(-15px) scale(1.05);
 
@@ -499,6 +505,11 @@ body {
     pointer-events: none;
     animation: char-float 3s ease-in-out infinite;
 }
+@media (max-width:900px){
+.p-cloud-img1{
+    display:none;
+}
+}
 .p-cloud-img2{
     position:absolute;
     right:-50px;
@@ -507,7 +518,14 @@ body {
     pointer-events: none;
     animation: char-float 3s ease-in-out infinite;
 }
+@media (max-width:900px){
+.p-cloud-img2{
+    height:auto;
+    width:700px;
+    right:-140px;
+} 
 
+}
 
 /* =========================
    RESPONSIVE DESIGN
